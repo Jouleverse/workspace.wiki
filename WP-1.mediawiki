@@ -1,0 +1,33 @@
+<pre>
+  WP: 1
+  Layer: Core
+  Title: 核心多签钱包管理 Co-owner of core multi-sigs
+  Author: 教链 <evan@blockcoach.com>
+  Comments-URI: https://github.com/Jouleverse/workspace/issues/1
+  Status: 试行 Experimental
+  Type: 标准工作量
+  Created: 2023-10-27
+  License: BSD-2-Clause
+</pre>
+
+==摘要 Abstract==
+
+本工作包定义了对Jouleverse高达1000亿(J)核心资产的管理工作相关内容。
+
+==版权 Copyright==
+
+This BIP is licensed under the 2-clause BSD license.
+
+==动议 Motivation==
+
+
+
+==规范 Specification==
+
+
+==理由 Rationale==
+
+
+==实施 Implementation==
+
+
