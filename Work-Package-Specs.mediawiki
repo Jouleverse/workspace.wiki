@@ -1,9 +1,9 @@
-== 标准工作包 Standardized WPs ==
+= 标准工作包 Standardized WPs =
 
-=== WP-1 核心多签钱包管理 Co-owner of core multi-sigs ===
+== WP-1 核心多签钱包管理 Co-owner of core multi-sigs ==
 
-=== WP-2 节点运行维护 Node Operation & Maintenance ===
+== WP-2 节点运行维护 Node Operation & Maintenance ==
 
-== 非标工作包 Ad-hoc WPs ==
+= 非标工作包 Ad-hoc WPs =
 
-=== WP-3 工作量证明统计和执行 PoWh statistics & execution ===
+== WP-3 工作量证明统计和执行 PoWh statistics & execution ==
