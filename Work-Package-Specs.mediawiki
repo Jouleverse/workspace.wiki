@@ -1,9 +1,32 @@
-= 标准工作包 Standardized WPs =
+== 说明 Preface ==
 
-== WP-1 核心多签钱包管理 Co-owner of core multi-sigs ==
+{|
+|+ 层（Layers）
+|-
+| 生态应用层 Eco App Layer
+|-
+| 基础应用层 Tools App Layer
+|-
+| 合约层 Contract Layer
+|-
+| 网络层 Network Layer
+|}
 
-== WP-2 节点运行维护 Node Operation & Maintenance ==
+== 标准工作包 Standardized WPs ==
 
-= 非标工作包 Ad-hoc WPs =
+=== WP-1 核心多签钱包管理 Co-owner of core multi-sigs ===
 
-== WP-3 工作量证明统计和执行 PoWh statistics & execution ==
+# Layer：合约层
+# 讨论区：https://github.com/Jouleverse/workspace/issues/1
+# 核心价值：共同保管创世时生成的核心资产Joule；审核对核心资产的使用，确保符合预算计划和审计标准
+# 主要工作量：响应多签钱包的签名操作，包括划拨预算、增减签名人等。按预算计划审查申请，及时响应；按规则审查增减签名人，执行操作。
+# 质量要求：通常应在24h内响应，最迟不得超过48h
+# 激励标准：标准工时。0.5h/月/钱包。
+# 激励对象：共同多签人。
+
+=== WP-2 节点运行维护 Node Operation & Maintenance ===
+
+== 非标工作包 Ad-hoc WPs ==
+
+=== WP-3 工作量证明统计和执行 PoWh statistics & execution ===
+
