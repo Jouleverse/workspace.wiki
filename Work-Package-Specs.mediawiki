@@ -123,18 +123,7 @@
 【注1】活跃用户目前有如下统计口径：
 # JNS项目报告的每月活跃用户（分组）
 
-=== WP-5 JNSDAO ===
-
-Layer: 应用。讨论区：https://github.com/Jouleverse/workspace/issues/5
-
-具体分解：
-
-WP-5.1
-
-WP-5.2
-
-
-=== WP-6 核心议会 ===
+=== WP-6 核心议会 Core Workshop ===
 
 {|
 | 6.1 层次
@@ -179,4 +168,13 @@ WP-5.2
 == 非标工作包 Ad-hoc WPs ==
 
 === WP-3 工作量证明统计和执行 PoWh statistics & execution ===
+
+
+== 混合工作包 Mixed WPs ==
+
+=== WP-5 JNSDAO ===
+
+Layer: 应用。讨论区：https://github.com/Jouleverse/workspace/issues/5
+
+
 
