@@ -5,7 +5,7 @@
 | 2023年9月
 |-
 | 统计规范([[Work Package Specs]])
-| v2
+| rev2
 |-
 | 统计人
 | evan.j
