@@ -9,3 +9,4 @@ CC = Core Contributors 核心贡献者
 | Jacky | @liujiaqiid |
 | 教链 | @hmisty |
 | Yihen | @Yihen-Liu |
+| 比尔盖 | @biergai |
