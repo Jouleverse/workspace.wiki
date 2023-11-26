@@ -2,6 +2,8 @@
 
 本知识库用于管理Jouleverse的核心工作和激励机制。
 
+参与核心工作的人被称为“核心贡献者”（core contributors）[点击此处查看核心贡献者列表](Core-Contributors)
+
 # 目标和原则
 
 目标：
